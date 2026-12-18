@@ -47,7 +47,7 @@ def sidebar():
 
 
 def footer():
-    return f'''<footer class="site-footer"><div><strong>Caio A. S. Coelho</strong><p>CPTEC / National Institute for Space Research · Brazil</p></div><div class="footer-right"><a href="mailto:caio.coelho@inpe.br">Contact</a><a href="sources.html">Sources & credits</a><p>Website demonstration · December 2026</p></div></footer>'''
+    return f'''<footer class="site-footer"><div><strong>Caio A. S. Coelho</strong><p>CPTEC / National Institute for Space Research · Brazil</p></div><div class="footer-right"><a href="mailto:caio.coelho@inpe.br">Contact</a><a href="sources.html">Sources & credits</a></div></footer>'''
 
 
 def page(title, active, body, description):
